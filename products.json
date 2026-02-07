@@ -1,0 +1,55 @@
+[
+    {
+        "id": 1,
+        "name": "Amul Butter",
+        "price": "$10",
+        "image": "./images/butter.png"
+        
+    },
+    {
+        "id": 2,
+        "name": "Aata",
+        "price": "$12.22",
+        "image": "images/aata.png"
+    },
+    {
+        "id": 3,
+        "name": "Bro-code",
+        "price": "$28",
+        "image": "images/beer.png"
+    },
+    {
+        "id": 4,
+        "name": "Chamanparas",
+        "price": "$9.88",
+        "image": "images/chamanparas.png"
+    },
+    {
+        "id": 5,
+        "name": "eggs",
+        "price": "$15.12",
+        "image": "images/egg.png"
+    },
+    {
+        "id": 6,
+        "name": "Herval OG",
+        "price": "$52.54",
+        "image": "images/leaf.png"
+    },
+    {
+        "id": 7,
+        "name": "Oil",
+        "price": "$6",
+        "image": "images/oil.png"
+    },
+    {
+        "id": 8,
+        "name": "Penat-butter",
+        "price": "$12",
+        "image": "images/penatbutter.png"
+    }
+]
+
+
+
+
